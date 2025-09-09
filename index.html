@@ -3,49 +3,197 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=\, initial-scale=1.0">
+    <link rel="stylesheet" href="reset.css">
     <title>Academia</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+        body,html{
+            font-family:"Poppins", sans-serif ;
+        }
+        strong{
+            color: #FB5B21;
+        }
+        header{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            background-color:#000000ef;
+            color: white;
+            height: 60px;
+            align-items: center;
+            position: fixed;                /* fixa no topo */
+            top: 0;                         /* topo da tela */
+            left: 0;
+            width: 100%;   
+            
+        }
+        header h1{
+            font-size: 2rem;
+        }
+        header nav {
+            width: 60%;
+            display: flex;
+           
+        }
+        header nav ul {
+            display: flex;
+            flex-direction: row;
+            width: 80%;
+            justify-content: space-around;
+
+        }
+        header nav ul li a {
+            color: white;
+        }
+        #home{
+            background-image: url('img/fundoHome.png');
+            background-size: cover;        /* Faz a imagem cobrir toda a tela */
+            background-position: center;   /* Centraliza a imagem */
+            background-repeat: no-repeat; 
+            color: white;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            align-items:center;
+            
+
+        }
+        .home-conteiner{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+            width: 80%;
+           
+        }
+        .home-conteiner h1{
+            justify-content: flex-start;
+            margin-bottom: 100px ;
+            font-size: 4rem;
+        }
+        .home-conteiner p {
+            text-align: center;
+            width: 70%;
+            font-size: 1.3rem;
+            margin: auto;
+            
+            line-height: 2;
+
+        }
+        .home-conteiner a{
+            background-color: #FB5B21;
+            color: white;
+            text-decoration: none;
+            padding: 1rem;
+            border-radius: 20px;
+            margin-top: 10px;
+        }
+        .sobre-conteiner{
+            height: 100vh;
+            background-color: #F2F2F2;
+            display: flex;
+            grid-template-columns: 1fr 1fr; /* duas colunas iguais */
+            align-items:stretch;
+            justify-content: space-between;            /* centraliza verticalmente */                    /* espaço entre as colunas */
+            padding: 0;
+        }
+        .sobre-conteiner img{
+            width: 110%;
+        }
+        .sobre-conteiner-text h1{
+            font-size: 4rem;
+            text-align: justify;
+            margin-left:3rem;
+            margin-top: 30px;
+        }
+        .sobre-conteiner-paragrafo{
+            width: 80%;
+            margin: 2rem auto;
+        }
+        .sobre-conteiner-paragrafo p {
+            font-size: 1re;
+
+        }
+        .sobre-qualidades{
+            width: 80%;
+            margin: 2rem auto;
+
+        }
+        .sobre-qualidades h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+
+        }
+        .sobre-qualidades p {
+            font-size: 1rem;
+            width: 80%;
+            margin: 2rem auto;
+
+        }
+        .sobre-qualidades ul li::before {
+            content: '✔';       
+            position: relative;
+            left: -29px;
+            top: 25px;    /* símbolo do check */                /* posição na frente do texto */
+            color: #FB5B21;         /* cor do check */
+            font-weight: bold; 
+            font-size: 1.5rem;     /* opcional, deixa mais visível */
+        }
+
+    </style>
 </head>
 <body>
     <header>
-        <h1> Academia </h1>
+        <h1> <Strong>Academia</Strong></h1>
         <nav>
             <ul>
-                <li><a href=""> Home </a></li>
-                <li><a href=""> Sobre </a></li>
-                <li><a href=""> Planos </a></li>
+                <li><a href="#home"> Home </a></li>
+                <li><a href="#sobre"> Sobre </a></li>
+                <li><a href="#planos"> Planos </a></li>
             </ul>
 
         </nav>
     </header>
     <main>
-        <section>
-            <h1> <strong>Transforme sua vida</strong> treinando com a gente</h1>
-            <p> “Treine em um ambiente moderno e acolhedor, com equipamentos de qualidade e professores preparados. Na Academia Bairro Fitness, sua saúde e bem-estar estão em primeiro lugar.” </p>
-            <a href="#planos"> Ver Planos </a>
+        <section id="home">
+            <section class="home-conteiner">
+                <h1> <strong>Transforme sua vida</strong> treinando com a gente</h1>
+                <p> “Treine em um ambiente moderno e acolhedor, com equipamentos de qualidade e professores preparados. Na Academia Bairro Fitness, sua saúde e bem-estar estão em primeiro lugar.” </p>
+                <a href="#planos"> Ver Planos </a>
+            </section>
+            
         </section>
         <section id="sobre">
-            <div>
-                <h1>Sobre</h1>
-                    <article> 
+            <div class="sobre-conteiner">
+                <div class="sobre-conteiner-text">
+                    <h1>Sobre</h1>
+                    <article class="sobre-conteiner-paragrafo"> 
                         <p><strong>A Academia Bairro </strong>  Fitness nasceu com o objetivo de oferecer <strong> saúde e bem-estar para a comunidade local.  </strong> Começamos pequenos, com poucos equipamentos e muita dedicação, e hoje somos referência no bairro, oferecendo treinos de qualidade, professores atenciosos e um ambiente acolhedor para todos que desejam transformar sua vida através da atividade física.”</p>
                     </article>
-                    <article>
+                    <article class="sobre-qualidades">
                             <ul>
                                 <li>
-                                    <h2> Atendimento próximo e personalizado</h2>
-                                    <p>equipe que conhece cada aluno pelo nome e acompanha sua evolução.</p>
+                                    <h2> <strong>Atendimento próximo e personalizado </strong></h2>
+                                    <p>equipe que conhece cada aluno pelo nome e acompanha sua evolução. Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt, molestias earum aperiam magnam suscipit repellat eos laudantium dolores accusantium delectus iusto modi quas quis cumque asperiores sequi</p>
                                 </li>
                                 <li>
-                                    <h2> Ambiente acolhedor e motivador </h2>
-                                    <p>espaço pensado para quem busca saúde, disciplina e bem-estar.</p>
+                                    <h2> <strong> Ambiente acolhedor e motivador</strong>  </h2>
+                                    <p>espaço pensado para quem busca saúde, disciplina e bem-estar. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus, cumque ab. Minima pariatur dolores quos impedit recusandae dolor mollitia. Quos sequi veniam similique esse nihil magnam enim rem sint eos.</p>
                                 </li>
                                 <li>
-                                    <h2> Atendimento próximo e personalizado</h2>
-                                    <p>opções que cabem no bolso sem abrir mão da qualidade.</p>
+                                    <h2> <strong> Atendimento próximo e personalizado </strong> </h2>
+                                    <p>opções que cabem no bolso sem abrir mão da qualidade. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas, atque quaerat nemo adipisci odio, ad laudantium ratione ipsum harum, dolore minus obcaecati fugiat. Laboriosam veniam consequatur nihil in placeat sapiente!</p>
                                 </li>
                             </ul>
 
                     </article>
+                </div>
+                
+                    <img src="img/sobreImage1.png" alt="foto do fundo da academia">
             </div>
             <div>
                 <img src="" alt="">
@@ -114,6 +262,7 @@
     </main>
     <footer>
        <p> Para saber mais entre en contato pelo instagram </p>
+
     </footer>
 </body>
 </html>
