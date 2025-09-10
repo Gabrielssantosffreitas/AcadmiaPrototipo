@@ -7,9 +7,19 @@
     <title>Academia</title>
 
     <style>
+        header {
+            box-sizing: border-box;
+            max-width: 100%;
+            overflow-x: hidden;
+        }
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
         @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
         body,html{
             font-family:"Poppins", sans-serif ;
+            overflow-x: hidden;
+            width: 100%;
         }
         strong{
             color: #FB5B21;
@@ -105,7 +115,8 @@
             padding: 0;
         }
         .sobre-conteiner img{
-            width: 110%;
+            width: 100%;
+            max-width: 100%;
         }
         .sobre-conteiner-text h1{
             font-size: 4rem;
@@ -115,6 +126,7 @@
         }
         .sobre-conteiner-paragrafo{
             width: 80%;
+            max-width: 100%;
             margin: 2rem auto;
         }
         .sobre-conteiner-paragrafo p {
@@ -147,8 +159,8 @@
             font-size: 1.5rem;     /* opcional, deixa mais visível */
         }
         #planos {
-            height: 100vh;
-           
+            height: auto;
+            padding: 100px 0;
         }
         #planos h1{
             font-size: 3rem;
@@ -228,8 +240,9 @@
             box-shadow:8px 9px 6px 4px rgba(0, 0, 0, 0.116);
         }
         #contato{
-            height: 100vh;
-             background-color: #F2F2F2;
+            height: auto;
+            background-color: #F2F2F2;
+            padding: 100px 0;
         }
         #contato h1 {
             font-size: 4rem;
@@ -275,6 +288,144 @@
             height: 10vh;
         }
         
+            /* Responsividade */
+            @media (max-width: 1024px) {
+                header nav {
+                    width: 80%;
+                }
+                .home-conteiner h1 {
+                    font-size: 2.5rem;
+                    margin-bottom: 50px;
+                }
+                .sobre-conteiner-text h1 {
+                    font-size: 2.5rem;
+                    margin-left: 1rem;
+                }
+                #planos h1 {
+                    font-size: 2rem;
+                }
+                #contato h1 {
+                    font-size: 2.5rem;
+                }
+            }
+
+            @media (max-width: 768px) {
+                #planos, #contato {
+                    padding: 50px 0;
+                }
+                header {
+                    display: none;
+                }
+                header nav {
+                    width: 100%;
+                }
+                header h1 {
+                    font-size: 1.8rem;
+                }
+                header nav ul {
+                    flex-direction: column;
+                    width: 100%;
+                    align-items: center;
+                }
+                header nav ul li {
+                    margin: 0.5rem 0;
+                }
+                #home {
+                    height: 70vh;
+                    padding-top: 60px;
+                }
+                .home-conteiner {
+                    width: 95%;
+                    max-width: 100%;
+                }
+                .home-conteiner h1 {
+                    font-size: 2rem;
+                    margin-bottom: 30px;
+                }
+                .home-conteiner p {
+                    width: 95%;
+                    font-size: 1rem;
+                }
+                .sobre-conteiner {
+                    flex-direction: column;
+                    align-items: center;
+                    height: auto;
+                    padding: 1rem 0;
+                }
+                .sobre-conteiner img {
+                    width: 100%;
+                    max-width: 100%;
+                    margin: 1rem 0;
+                }
+                .sobre-conteiner-text h1 {
+                    font-size: 2rem;
+                    margin-left: 0;
+                    text-align: center;
+                }
+                .sobre-conteiner-paragrafo,
+                .sobre-qualidades {
+                    width: 95%;
+                    margin: 1rem auto;
+                }
+                #planos .planos-conteiner-article {
+                    flex-direction: column;
+                    margin-top: 50px;
+                }
+                #planos article {
+                    width: 90%;
+                    margin-bottom: 2rem;
+                    height: auto;
+                }
+                .btn-planos {
+                    width: 90%;
+                    padding: 1rem;
+                }
+                .home-conteiner a {
+                    padding: 1.2rem;
+                    font-size: 1.1rem;
+                    width: 60%;
+                    text-align: center;
+                }
+                #contato .contato-horario {
+                    margin-top: 30px;
+                    font-size: 1rem;
+                }
+                .contato-conteiner {
+                    margin-top: 50px;
+                    height: auto;
+                }
+                .contato-lista {
+                    flex-direction: column;
+                    font-size: 1.2rem;
+                    margin-bottom: 30px;
+                }
+                .contato-lista li {
+                    margin: 1rem 0;
+                }
+                iframe {
+                    height: 250px;
+                    width: 100%;
+                    max-width: 100%;
+                }
+                footer {
+                    height: auto;
+                    font-size: 1rem;
+                    padding: 1rem 0;
+                }
+            }
+
+            @media (max-width: 480px) {
+                h1{
+                    font-size: 1.8rem;
+                }
+                header h1 {
+                    font-size: 1.8rem;
+                    position:relative;
+                    margin-bottom: 1rem;
+                }
+
+               
+            }
     </style>
 </head>
 <body>
