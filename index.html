@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=\, initial-scale=1.0">
@@ -227,7 +227,54 @@
         .meio{
             box-shadow:8px 9px 6px 4px rgba(0, 0, 0, 0.116);
         }
+        #contato{
+            height: 100vh;
+             background-color: #F2F2F2;
+        }
+        #contato h1 {
+            font-size: 4rem;
+            text-align: center;
 
+        }
+        #contato .contato-horario {
+            margin-top: 100px;
+            font-size: 1.5rem;
+            text-align: center;
+
+        }
+        .contato-conteiner{
+            margin-top: 200px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 50%;
+        }
+        .contato-lista{
+            font-size: 2rem;
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin-bottom: 100px;
+        }
+        .contato-lista a {
+            text-decoration: none;
+            color: white;
+            background-color: #FB5B21;
+            border-radius: 20px;
+            padding: 1rem;
+        }
+        footer{
+            background-color: black;
+            color: white;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 10vh;
+        }
+        
     </style>
 </head>
 <body>
@@ -235,9 +282,10 @@
         <h1> <Strong>Academia</Strong></h1>
         <nav>
             <ul>
-                <li><a href="#home"> Home </a></li>
-                <li><a href="#sobre"> Sobre </a></li>
-                <li><a href="#planos"> Planos </a></li>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#planos">Planos</a></li>
+                <li><a href="#contato">Contato</a></li>
             </ul>
 
         </nav>
@@ -302,6 +350,7 @@
                     </div>
                     <a href="" class="btn-planos"> Adiquirir plano </a>
                 </article >
+                
                 <article class="meio">
                     <h2>Plano Premium</h2>
                     <div class="sobre-preco">
@@ -340,14 +389,16 @@
         </section>
          <section id="contato">  
             <h1> contato</h1>
-            <p> ⏰ Segunda a Sexta: 6h às 22h | Sábado: 8h às 14h” </p>
-            <ul>
-                <li><p>Rua lorem ipsum,Numero: 999, Bairro: Lorem </p></li>
-                <li> <a href="">+xx (xx) 9xxxx-xxxx</a></li>
-                <li> <a href="">Instagram</a></li>
-                <li> <a href="">Fecebook</a></li>
-            </ul>
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d18559.648614497095!2d-43.94160002249586!3d-19.924292428811828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa699efaab954d5%3A0x70d68d04878c017!2sParque%20Municipal%20Am%C3%A9rico%20Renn%C3%A9%20Giannetti!5e1!3m2!1spt-BR!2sbr!4v1757395802216!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <p class="contato-horario">Segunda a Sexta: 6h às 22h | Sábado: 8h às 14h” </p>
+            <div class="contato-conteiner">
+                    <ul class="contato-lista">
+                        <li><p> <Strong>Rua</Strong> lorem ipsum, <strong>Numero:</strong> 999,  <strong>Bairro:</strong> Lorem </p></li>
+                        <li> <a href="">whatssap</a></li>
+                        <li> <a href="">Instagram</a></li>
+                        <li> <a href="">Fecebook</a></li>
+                    </ul>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d18559.648614497095!2d-43.94160002249586!3d-19.924292428811828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa699efaab954d5%3A0x70d68d04878c017!2sParque%20Municipal%20Am%C3%A9rico%20Renn%C3%A9%20Giannetti!5e1!3m2!1spt-BR!2sbr!4v1757395802216!5m2!1spt-BR!2sbr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
         </section>
     </main>
     <footer>
